@@ -1,0 +1,6 @@
+models/
+build/
+.vscode/
+docs/NOTES.md
+*.o
+llm
